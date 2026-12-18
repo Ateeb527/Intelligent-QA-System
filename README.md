@@ -12,7 +12,9 @@ Key Features
 System Architecture
 ```mermaid
 flowchart TD
-   <img width="1346" height="2748" alt="image" src="https://github.com/user-attachments/assets/bafd7da7-7a13-4cf6-9842-e8683e28666e" />
+
+<img width="442" height="906" alt="image" src="https://github.com/user-attachments/assets/b04cbb58-6944-4354-a2e4-18896860080c" />
+
 
 ```
 Retrieval and generation pipeline
