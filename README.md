@@ -12,8 +12,8 @@ Key Features
 System Architecture
 ```mermaid
 flowchart TD
-   
-    ![alt text](image.png)
+   <img width="1346" height="2748" alt="image" src="https://github.com/user-attachments/assets/bafd7da7-7a13-4cf6-9842-e8683e28666e" />
+
 ```
 Retrieval and generation pipeline
 1. Ingestion: Extract selectable text page by page using PyPDF, normalize whitespace, and split text into 900-character chunks with 150-character overlap. Each chunk receives a unique ID, filename and page number.
